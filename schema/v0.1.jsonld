@@ -1,0 +1,39 @@
+{
+  "@context": {
+    "@vocab": "https://ontology.kerningai.eu/v0.1/",
+    "schema": "https://schema.org/",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@graph": [
+    {
+      "@id": "Site",
+      "@type": "Class",
+      "comment": "A physical location operated by a tenant. Has a Locale, an Operator, and zero or more Assets. (Placeholder — replace with real ontology.)"
+    },
+    {
+      "@id": "Asset",
+      "@type": "Class",
+      "comment": "A piece of equipment under operational management. Subclasses include CookingAsset, RefrigerationAsset, ExtractionAsset, MachineTool, Vehicle."
+    },
+    {
+      "@id": "Reading",
+      "@type": "Class",
+      "comment": "A timestamped observation against an Asset — temperature, vibration, energy, hours-of-operation, etc."
+    },
+    {
+      "@id": "Event",
+      "@type": "Class",
+      "comment": "A discrete operational event — start/stop, alarm, maintenance, cleaning, audit."
+    },
+    {
+      "@id": "Operator",
+      "@type": "Class",
+      "comment": "A person performing work at a Site. Linked to Events they perform; linked to Roles they hold."
+    },
+    {
+      "@id": "Compliance",
+      "@type": "Class",
+      "comment": "An evidentiary trail proving conformance to a Standard — HACCP, ISO, OSHA, etc. — built from Readings and Events."
+    }
+  ]
+}
